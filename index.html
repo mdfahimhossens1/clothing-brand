@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MAISON VÊTIR — Premium Fashion House</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- ANNOUNCEMENT -->
+<div class="announce">
+  <strong>New Arrival:</strong> &nbsp;Summer Linen Collection 2025 — Free Shipping on Orders Over ৳2,500
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#">Maison Vêtir</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="#collection">New Arrivals</a></li>
+        <li class="nav-item"><a class="nav-link" href="#categories">Women</a></li>
+        <li class="nav-item"><a class="nav-link" href="#categories">Men</a></li>
+        <li class="nav-item"><a class="nav-link" href="#lookbook">Lookbook</a></li>
+        <li class="nav-item"><a class="nav-link" href="#bestsellers">Best Sellers</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-icons d-flex align-items-center">
+        <a href="#"><i class="bi bi-search"></i></a>
+        <a href="#"><i class="bi bi-person"></i></a>
+        <a href="#" style="position:relative">
+          <i class="bi bi-bag"></i>
+          <span class="cart-count">3</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div id="hero">
+  <div class="hero-left">
+    <img class="hero-left-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&auto=format&fit=crop&q=80" alt="Hero Fashion"/>
+    <div class="hero-left-content">
+      <div class="hero-season">SS25 Collection</div>
+      <h1>The<br/><em>Art</em><br/>of Dressing</h1>
+      <a href="#collection" class="btn-hero-shop mt-5 d-inline-flex">Shop Now <i class="bi bi-arrow-right"></i></a>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-right-top">
+      <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=700&auto=format&fit=crop&q=80" alt="Fashion 2"/>
+    </div>
+    <div class="hero-right-bottom">
+      <p>Crafted with intention.<br/>Worn with purpose.</p>
+      <a href="#story" class="btn-hero-shop" style="padding:12px 22px;font-size:0.68rem">Our Story →</a>
+    </div>
+  </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-inner">
+    <span class="marquee-item">Sustainable Fabrics <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Handcrafted Luxury <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Timeless Silhouettes <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Made in Bangladesh <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Free Returns <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Ethical Fashion <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Summer Collection 2025 <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Sustainable Fabrics <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Handcrafted Luxury <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Timeless Silhouettes <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Made in Bangladesh <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Free Returns <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Ethical Fashion <span class="marquee-sep">✦</span></span>
+    <span class="marquee-item">Summer Collection 2025 <span class="marquee-sep">✦</span></span>
+  </div>
+</div>
+
+<!-- FEATURES STRIP -->
+<section id="features" style="padding:60px 0;border-bottom:1px solid var(--border)">
+  <div class="container">
+    <div class="row g-0">
+      <div class="col-md-3 fade-up">
+        <div class="feature-item">
+          <div class="fi-icon"><i class="bi bi-truck"></i></div>
+          <h5>Free Shipping</h5>
+          <p>Complimentary delivery on all orders over ৳2,500 across Bangladesh</p>
+        </div>
+      </div>
+      <div class="col-md-3 fade-up">
+        <div class="feature-item">
+          <div class="fi-icon"><i class="bi bi-arrow-counterclockwise"></i></div>
+          <h5>Easy Returns</h5>
+          <p>Hassle-free 30-day returns. No questions asked, full refund guaranteed</p>
+        </div>
+      </div>
+      <div class="col-md-3 fade-up">
+        <div class="feature-item">
+          <div class="fi-icon"><i class="bi bi-patch-check"></i></div>
+          <h5>Authentic Quality</h5>
+          <p>Premium fabrics sourced ethically. Every piece inspected before delivery</p>
+        </div>
+      </div>
+      <div class="col-md-3 fade-up">
+        <div class="feature-item">
+          <div class="fi-icon"><i class="bi bi-headset"></i></div>
+          <h5>Styling Support</h5>
+          <p>Personal stylists available via chat or WhatsApp, 10AM – 8PM daily</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTION -->
+<section id="collection">
+  <div class="container">
+    <div class="row align-items-end mb-5">
+      <div class="col-lg-6 fade-up">
+        <div class="sec-eyebrow">SS25 Collection</div>
+        <h2 class="sec-title">New <em>Arrivals</em></h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="col-lg-6 d-flex align-items-end justify-content-lg-end gap-3 fade-up">
+        <div class="collection-filter">
+          <button class="cf-btn active">All</button>
+          <button class="cf-btn">Women</button>
+          <button class="cf-btn">Men</button>
+          <button class="cf-btn">Accessories</button>
+        </div>
+      </div>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-3 col-6 fade-up">
+        <div class="product-card">
+          <div class="pc-img">
+            <span class="pc-new">New</span>
+            <button class="pc-wishlist"><i class="bi bi-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=500&auto=format&fit=crop&q=80" alt="Linen Dress"/>
+            <div class="pc-overlay"><button class="btn-add-cart">Add to Bag</button></div>
+          </div>
+          <div class="pc-info">
+            <div class="pc-cat">Women · Dresses</div>
+            <h5>Linen Wrap Dress</h5>
+            <div class="pc-price">৳4,800</div>
+            <div class="pc-colors">
+              <div class="pc-color active" style="background:#C4A882"></div>
+              <div class="pc-color" style="background:#3A3A38"></div>
+              <div class="pc-color" style="background:#E8E0D0"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6 fade-up">
+        <div class="product-card">
+          <div class="pc-img">
+            <button class="pc-wishlist"><i class="bi bi-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=500&auto=format&fit=crop&q=80" alt="Blazer"/>
+            <div class="pc-overlay"><button class="btn-add-cart">Add to Bag</button></div>
+          </div>
+          <div class="pc-info">
+            <div class="pc-cat">Men · Outerwear</div>
+            <h5>Structured Blazer</h5>
+            <div class="pc-price">৳8,500 <span class="old-price">৳10,200</span></div>
+            <div class="pc-colors">
+              <div class="pc-color active" style="background:#1C1C1A"></div>
+              <div class="pc-color" style="background:#6B5E52"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6 fade-up">
+        <div class="product-card">
+          <div class="pc-img">
+            <span class="pc-new">New</span>
+            <button class="pc-wishlist"><i class="bi bi-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=500&auto=format&fit=crop&q=80" alt="Silk Top"/>
+            <div class="pc-overlay"><button class="btn-add-cart">Add to Bag</button></div>
+          </div>
+          <div class="pc-info">
+            <div class="pc-cat">Women · Tops</div>
+            <h5>Silk Drape Top</h5>
+            <div class="pc-price">৳3,200</div>
+            <div class="pc-colors">
+              <div class="pc-color active" style="background:#D4AF72"></div>
+              <div class="pc-color" style="background:#9B7653"></div>
+              <div class="pc-color" style="background:#E8E0D0"></div>
+              <div class="pc-color" style="background:#2C4A3E"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6 fade-up">
+        <div class="product-card">
+          <div class="pc-img">
+            <button class="pc-wishlist"><i class="bi bi-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500&auto=format&fit=crop&q=80" alt="Trousers"/>
+            <div class="pc-overlay"><button class="btn-add-cart">Add to Bag</button></div>
+          </div>
+          <div class="pc-info">
+            <div class="pc-cat">Men · Trousers</div>
+            <h5>Wide-Leg Trousers</h5>
+            <div class="pc-price">৳5,400</div>
+            <div class="pc-colors">
+              <div class="pc-color active" style="background:#8C8070"></div>
+              <div class="pc-color" style="background:#F5F0E8"></div>
+              <div class="pc-color" style="background:#2C2C2A"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6 fade-up">
+        <div class="product-card">
+          <div class="pc-img">
+            <span class="pc-new">Sale</span>
+            <button class="pc-wishlist"><i class="bi bi-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=500&auto=format&fit=crop&q=80" alt="Co-ord"/>
+            <div class="pc-overlay"><button class="btn-add-cart">Add to Bag</button></div>
+          </div>
+          <div class="pc-info">
+            <div class="pc-cat">Women · Sets</div>
+            <h5>Linen Co-ord Set</h5>
+            <div class="pc-price">৳6,200 <span class="old-price">৳7,800</span></div>
+            <div class="pc-colors">
+              <div class="pc-color active" style="background:#C4A882"></div>
+              <div class="pc-color" style="background:#5C7A6B"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6 fade-up">
+        <div class="product-card">
+          <div class="pc-img">
+            <button class="pc-wishlist"><i class="bi bi-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1608234807905-4466023792f5?w=500&auto=format&fit=crop&q=80" alt="Jacket"/>
+            <div class="pc-overlay"><button class="btn-add-cart">Add to Bag</button></div>
+          </div>
+          <div class="pc-info">
+            <div class="pc-cat">Men · Jackets</div>
+            <h5>Cotton Overshirt</h5>
+            <div class="pc-price">৳4,200</div>
+            <div class="pc-colors">
+              <div class="pc-color active" style="background:#6B5E52"></div>
+              <div class="pc-color" style="background:#2C4A3E"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6 fade-up">
+        <div class="product-card">
+          <div class="pc-img">
+            <span class="pc-new">New</span>
+            <button class="pc-wishlist"><i class="bi bi-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=500&auto=format&fit=crop&q=80" alt="Skirt"/>
+            <div class="pc-overlay"><button class="btn-add-cart">Add to Bag</button></div>
+          </div>
+          <div class="pc-info">
+            <div class="pc-cat">Women · Skirts</div>
+            <h5>Midi Pleated Skirt</h5>
+            <div class="pc-price">৳3,600</div>
+            <div class="pc-colors">
+              <div class="pc-color active" style="background:#E8E0D0"></div>
+              <div class="pc-color" style="background:#8C8070"></div>
+              <div class="pc-color" style="background:#1C1C1A"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6 fade-up">
+        <div class="product-card">
+          <div class="pc-img">
+            <button class="pc-wishlist"><i class="bi bi-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500&auto=format&fit=crop&q=80" alt="Bag"/>
+            <div class="pc-overlay"><button class="btn-add-cart">Add to Bag</button></div>
+          </div>
+          <div class="pc-info">
+            <div class="pc-cat">Accessories · Bags</div>
+            <h5>Woven Tote Bag</h5>
+            <div class="pc-price">৳2,800</div>
+            <div class="pc-colors">
+              <div class="pc-color active" style="background:#C4A882"></div>
+              <div class="pc-color" style="background:#1C1C1A"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5 fade-up">
+      <a href="#" class="btn-hero-shop">View All Pieces &nbsp;<i class="bi bi-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND STORY -->
+<section id="story" style="padding:0">
+  <div class="story-grid">
+    <div class="story-img">
+      <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=900&auto=format&fit=crop&q=80" alt="Story"/>
+      <div class="story-img-overlay"></div>
+    </div>
+    <div class="story-content fade-up">
+      <div class="sec-eyebrow">Our Philosophy</div>
+      <h2 class="sec-title">Dressed with<br/><em>Intention</em></h2>
+      <div class="sec-line"></div>
+      <p class="sec-desc">Maison Vêtir was born in the ateliers of Dhaka with a single belief — that clothing should feel as considered as it looks. We create garments that honour the body, respect the earth, and endure beyond trends.</p>
+      <p class="sec-desc mt-3">Every thread is traced. Every stitch is intentional. We partner with artisans who share our values — because fashion made with care simply looks better.</p>
+      <div class="d-flex gap-4 mt-5 flex-wrap">
+        <div class="story-stat"><div class="ss-num">2016</div><div class="ss-lbl">Founded</div></div>
+        <div class="story-stat"><div class="ss-num">45+</div><div class="ss-lbl">Artisan Partners</div></div>
+        <div class="story-stat"><div class="ss-num">100%</div><div class="ss-lbl">Natural Fibres</div></div>
+      </div>
+      <a href="#" class="btn-story">Read Our Story <i class="bi bi-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="categories">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <div class="sec-eyebrow">Shop by Category</div>
+      <h2 class="sec-title">Discover Your <em>Style</em></h2>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-4 col-md-6 fade-up">
+        <a href="#" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&auto=format&fit=crop&q=80" alt="Women"/>
+          <div class="cat-overlay">
+            <div class="cat-arrow"><i class="bi bi-arrow-up-right"></i></div>
+            <div class="cat-name">Women</div>
+            <div class="cat-count">86 Pieces</div>
+          </div>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6 fade-up">
+        <a href="#" class="cat-card">
+          <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=600&auto=format&fit=crop&q=80" alt="Men"/>
+          <div class="cat-overlay">
+            <div class="cat-arrow"><i class="bi bi-arrow-up-right"></i></div>
+            <div class="cat-name">Men</div>
+            <div class="cat-count">64 Pieces</div>
+          </div>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-12 fade-up">
+        <div class="d-flex flex-column gap-3" style="height:100%">
+          <a href="#" class="cat-card" style="flex:1">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&auto=format&fit=crop&q=80" alt="Accessories" style="height:190px"/>
+            <div class="cat-overlay">
+              <div class="cat-arrow"><i class="bi bi-arrow-up-right"></i></div>
+              <div class="cat-name">Accessories</div>
+              <div class="cat-count">32 Pieces</div>
+            </div>
+          </a>
+          <a href="#" class="cat-card" style="flex:1">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&auto=format&fit=crop&q=80" alt="Sale" style="height:190px"/>
+            <div class="cat-overlay" style="background:linear-gradient(to top,rgba(184,151,90,0.85) 0%,transparent 60%)">
+              <div class="cat-arrow"><i class="bi bi-arrow-up-right"></i></div>
+              <div class="cat-name">Sale</div>
+              <div class="cat-count">Up to 40% Off</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOOKBOOK -->
+<section id="lookbook" style="padding-top:0">
+  <div class="container-fluid px-3">
+    <div class="text-center mb-5 fade-up">
+      <div class="sec-eyebrow">SS25 Editorial</div>
+      <h2 class="sec-title">The <em>Lookbook</em></h2>
+    </div>
+    <div class="lookbook-grid fade-up">
+      <div class="lb-item tall">
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&auto=format&fit=crop&q=80" alt="Look 1"/>
+        <div class="lb-overlay"><span class="lb-view">View Look →</span></div>
+      </div>
+      <div class="lb-item">
+        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&auto=format&fit=crop&q=80" alt="Look 2"/>
+        <div class="lb-overlay"><span class="lb-view">View Look →</span></div>
+      </div>
+      <div class="lb-item">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600&auto=format&fit=crop&q=80" alt="Look 3"/>
+        <div class="lb-overlay"><span class="lb-view">View Look →</span></div>
+      </div>
+      <div class="lb-item">
+        <img src="https://images.unsplash.com/photo-1520975916090-a164cb7e226c?w=600&auto=format&fit=crop&q=80" alt="Look 4"/>
+        <div class="lb-overlay"><span class="lb-view">View Look →</span></div>
+      </div>
+      <div class="lb-item">
+        <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=600&auto=format&fit=crop&q=80" alt="Look 5"/>
+        <div class="lb-overlay"><span class="lb-view">View Look →</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEST SELLERS -->
+<section id="bestsellers">
+  <div class="container">
+    <div class="row align-items-end mb-5">
+      <div class="col-lg-6 fade-up">
+        <div class="sec-eyebrow">Top Picks</div>
+        <h2 class="sec-title">Best <em>Sellers</em></h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="col-lg-6 text-lg-end fade-up">
+        <a href="#" style="color:var(--gold-lt);font-size:0.72rem;letter-spacing:0.16em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid rgba(212,175,114,0.3);padding-bottom:2px">See All →</a>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-3 col-6 fade-up">
+        <div class="bs-card">
+          <div class="bs-num">01</div>
+          <img src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?w=500&auto=format&fit=crop&q=80" alt="Best 1"/>
+          <div class="bs-info">
+            <div class="bs-name">Cashmere Turtleneck</div>
+            <div class="bs-price">৳7,200</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6 fade-up">
+        <div class="bs-card">
+          <div class="bs-num">02</div>
+          <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&auto=format&fit=crop&q=80" alt="Best 2"/>
+          <div class="bs-info">
+            <div class="bs-name">High-Rise Wide Jeans</div>
+            <div class="bs-price">৳5,500</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6 fade-up">
+        <div class="bs-card">
+          <div class="bs-num">03</div>
+          <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=500&auto=format&fit=crop&q=80" alt="Best 3"/>
+          <div class="bs-info">
+            <div class="bs-name">Trench Coat</div>
+            <div class="bs-price">৳12,800</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-6 fade-up">
+        <div class="bs-card">
+          <div class="bs-num">04</div>
+          <img src="https://images.unsplash.com/photo-1554412933-514a83d2f3c8?w=500&auto=format&fit=crop&q=80" alt="Best 4"/>
+          <div class="bs-info">
+            <div class="bs-name">Leather Crossbody</div>
+            <div class="bs-price">৳6,400</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <div class="sec-eyebrow">What They Say</div>
+      <h2 class="sec-title">Worn & <em>Loved</em></h2>
+    </div>
+    <div class="row g-5">
+      <div class="col-lg-4 fade-up">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">"The linen co-ord set is everything I wanted — minimal, elegant, and feels incredible on the skin."</div>
+        <div class="testi-author">— <strong>Tasmia R.</strong>, Dhaka</div>
+      </div>
+      <div class="col-lg-4 fade-up">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">"Finally a Bangladeshi brand that understands quality. The blazer fits like it was made for me. Worth every taka."</div>
+        <div class="testi-author">— <strong>Karim A.</strong>, Chittagong</div>
+      </div>
+      <div class="col-lg-4 fade-up">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">"I've ordered five times now. The packaging, the quality, the service — Maison Vêtir is in a class of its own."</div>
+        <div class="testi-author">— <strong>Nusrat B.</strong>, Sylhet</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section id="instagram" style="padding:0">
+  <div class="ig-header container">
+    <div class="sec-eyebrow" style="color:var(--gold);justify-content:center;display:flex">@maisonvetir</div>
+    <h2 class="sec-title" style="color:white;text-align:center">Follow the <em style="color:var(--gold-lt)">Journey</em></h2>
+    <p>Tag us in your looks and be featured on our page</p>
+  </div>
+  <div class="ig-grid">
+    <div class="ig-item">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&auto=format&fit=crop&q=80" alt="IG 1"/>
+      <div class="ig-overlay"><i class="bi bi-instagram ig-icon"></i></div>
+    </div>
+    <div class="ig-item">
+      <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=300&auto=format&fit=crop&q=80" alt="IG 2"/>
+      <div class="ig-overlay"><i class="bi bi-instagram ig-icon"></i></div>
+    </div>
+    <div class="ig-item">
+      <img src="https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?w=300&auto=format&fit=crop&q=80" alt="IG 3"/>
+      <div class="ig-overlay"><i class="bi bi-instagram ig-icon"></i></div>
+    </div>
+    <div class="ig-item">
+      <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=300&auto=format&fit=crop&q=80" alt="IG 4"/>
+      <div class="ig-overlay"><i class="bi bi-instagram ig-icon"></i></div>
+    </div>
+    <div class="ig-item">
+      <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=300&auto=format&fit=crop&q=80" alt="IG 5"/>
+      <div class="ig-overlay"><i class="bi bi-instagram ig-icon"></i></div>
+    </div>
+    <div class="ig-item">
+      <img src="https://images.unsplash.com/photo-1532453288672-3a17f2e980ae?w=300&auto=format&fit=crop&q=80" alt="IG 6"/>
+      <div class="ig-overlay"><i class="bi bi-instagram ig-icon"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="newsletter">
+  <div class="container position-relative">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 fade-up">
+        <div class="sec-eyebrow" style="color:rgba(255,255,255,0.6)">Stay Connected</div>
+        <h2 class="sec-title" style="color:white;font-size:clamp(2rem,3.5vw,3rem)">Join the Maison <em style="color:white;opacity:0.7">Inner Circle</em></h2>
+        <div class="sec-line" style="background:rgba(255,255,255,0.4)"></div>
+        <p class="sec-desc">Early access to new collections. Members-only offers. Style guides from our creative team. No noise — only what matters.</p>
+        <div class="d-flex flex-column gap-2 mt-4">
+          <div class="nl-perk"><i class="bi bi-check"></i>15% off your first order</div>
+          <div class="nl-perk"><i class="bi bi-check"></i>Early access to sales</div>
+          <div class="nl-perk"><i class="bi bi-check"></i>Free styling consultations</div>
+        </div>
+      </div>
+      <div class="col-lg-7 fade-up">
+        <div class="nl-form">
+          <input type="email" placeholder="Enter your email address"/>
+          <button type="button" onclick="this.textContent='✓ Subscribed';this.style.color='white';setTimeout(()=>this.textContent='Subscribe',3000)">Subscribe →</button>
+        </div>
+        <p style="font-size:0.7rem;color:rgba(255,255,255,0.4);margin-top:14px;letter-spacing:0.06em">We respect your privacy. Unsubscribe anytime. No spam — ever.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+  <div class="container">
+    <div class="row align-items-end mb-5">
+      <div class="col-lg-6 fade-up">
+        <div class="sec-eyebrow">From the Atelier</div>
+        <h2 class="sec-title">Style <em>Journal</em></h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="col-lg-6 text-lg-end fade-up">
+        <a href="#" class="read-link" style="margin-top:0">All Articles <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 fade-up">
+        <div class="blog-card">
+          <div class="bl-img"><img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=600&auto=format&fit=crop&q=80" alt="Blog 1"/></div>
+          <div class="bl-body">
+            <div class="bl-tag">Style Guide</div>
+            <h5>How to Build a Capsule Wardrobe That Actually Works</h5>
+            <p>The art of owning less but wearing more — a curated guide to building a wardrobe you'll love every single day.</p>
+            <div class="bl-meta"><span>April 2, 2025</span><span>·</span><span>6 min read</span></div>
+            <a href="#" class="read-link">Read Article <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 fade-up">
+        <div class="blog-card">
+          <div class="bl-img"><img src="https://images.unsplash.com/photo-1520006403909-838d6b92c22e?w=600&auto=format&fit=crop&q=80" alt="Blog 2"/></div>
+          <div class="bl-body">
+            <div class="bl-tag">Sustainability</div>
+            <h5>Why We Only Use Natural Fibres (And Why It Matters)</h5>
+            <p>From linen fields to your wardrobe — the full story of how we source our fabrics and why it shapes every decision we make.</p>
+            <div class="bl-meta"><span>March 18, 2025</span><span>·</span><span>4 min read</span></div>
+            <a href="#" class="read-link">Read Article <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 fade-up">
+        <div class="blog-card">
+          <div class="bl-img"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&auto=format&fit=crop&q=80" alt="Blog 3"/></div>
+          <div class="bl-body">
+            <div class="bl-tag">Behind the Scenes</div>
+            <h5>Inside Our SS25 Shoot: A Day in the Dhaka Atelier</h5>
+            <p>From moodboards at dawn to the final golden-hour frame — a candid look at how we bring a collection to life.</p>
+            <div class="bl-meta"><span>Feb 28, 2025</span><span>·</span><span>5 min read</span></div>
+            <a href="#" class="read-link">Read Article <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="padding:0">
+  <div class="contact-grid">
+    <div class="contact-img">
+      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&auto=format&fit=crop&q=80" alt="Contact"/>
+    </div>
+    <div class="contact-form-wrap fade-up">
+      <div class="sec-eyebrow">Get in Touch</div>
+      <h2 class="sec-title">We'd Love to<br/><em>Hear From You</em></h2>
+      <div class="sec-line"></div>
+      <p class="sec-desc mb-5">Whether you have a question about sizing, styling, or a custom order — our team is here to help.</p>
+      <div>
+        <label class="cf-label">Your Name</label>
+        <input class="cf-input" type="text" placeholder="Full name"/>
+        <label class="cf-label">Email Address</label>
+        <input class="cf-input" type="email" placeholder="your@email.com"/>
+        <label class="cf-label">Subject</label>
+        <input class="cf-input" type="text" placeholder="e.g. Custom Order, Sizing Help…"/>
+        <label class="cf-label">Message</label>
+        <textarea class="cf-input" rows="4" placeholder="Tell us how we can help…" style="resize:none"></textarea>
+        <button class="btn-contact-submit" onclick="this.textContent='✓ Message Sent';setTimeout(()=>this.textContent='Send Message',3000)">Send Message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-brand">Maison Vêtir</div>
+        <div class="footer-tagline">Dressed with Intention</div>
+        <p class="footer-desc">Premium fashion house based in Dhaka, Bangladesh. Creating timeless garments from natural fibres since 2016.</p>
+        <div class="footer-social mt-4">
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-pinterest"></i></a>
+          <a href="#"><i class="bi bi-tiktok"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <div class="footer-heading">Shop</div>
+        <ul class="footer-links">
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">Sale</a></li>
+          <li><a href="#">Lookbook</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <div class="footer-heading">Help</div>
+        <ul class="footer-links">
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Care Guide</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-heading">Brand</div>
+        <ul class="footer-links">
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Artisan Partners</a></li>
+          <li><a href="#">Style Journal</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+        <div class="mt-4">
+          <div class="footer-heading">Payment Methods</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <span style="border:1px solid rgba(255,255,255,0.1);padding:5px 10px;font-size:0.68rem;color:rgba(255,255,255,0.4);letter-spacing:0.06em">bKash</span>
+            <span style="border:1px solid rgba(255,255,255,0.1);padding:5px 10px;font-size:0.68rem;color:rgba(255,255,255,0.4);letter-spacing:0.06em">Nagad</span>
+            <span style="border:1px solid rgba(255,255,255,0.1);padding:5px 10px;font-size:0.68rem;color:rgba(255,255,255,0.4);letter-spacing:0.06em">VISA</span>
+            <span style="border:1px solid rgba(255,255,255,0.1);padding:5px 10px;font-size:0.68rem;color:rgba(255,255,255,0.4);letter-spacing:0.06em">Mastercard</span>
+            <span style="border:1px solid rgba(255,255,255,0.1);padding:5px 10px;font-size:0.68rem;color:rgba(255,255,255,0.4);letter-spacing:0.06em">COD</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="row align-items-center">
+        <div class="col-md-6"><p>© 2025 Maison Vêtir. All rights reserved.</p></div>
+        <div class="col-md-6 text-md-end d-flex gap-3 justify-content-md-end">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="bi bi-chevron-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
